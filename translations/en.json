@@ -9,6 +9,12 @@
     "off": "OFF",
     "quiet": "QUIET"
   },
+  "bench": {
+    "benchmark_couldn_t_keep_the_game_not_sta": "Benchmark: couldn't keep the game - not started",
+    "benchmark_done_perf_log_txt_is_in_the_sa": "Benchmark done - perf_log.txt is in the save folder",
+    "benchmark_the_game_couldn_t_be_put_back": "Benchmark: the game couldn't be put back - load your commander again, and send perf_log.txt",
+    "dock_first_the_benchmark_starts_and_ends": "Dock first: the benchmark starts and ends docked"
+  },
   "capital": {
     "all_batteries_cover_the_jump_we_re_leavi": "All batteries, cover the jump. We're leaving.",
     "all_wings_this_is_n_we_re_on_station_for": "All wings, this is {1}. We're on station - form up on us.",
@@ -1380,6 +1386,7 @@
     "lock_colours": "Lock colours:",
     "map_panels": "Map panels:",
     "matched": "MATCHED",
+    "measures_the_vita_about_5_minutes_then_b": "Measures the Vita: about 5 minutes, then back here (START stops it)",
     "missions": "Missions",
     "_max_missions": "at most 11 letters, not counting {1} {2}",
     "nearest": "NEAREST",
@@ -1437,6 +1444,7 @@
     "test_build_a_week_passes_n_weekly_tick_r": "Test build: a week passes - {1} weekly tick run",
     "test_build_a_week_passes_n_weekly_ticks": "Test build: a week passes - {1} weekly ticks run",
     "test_build_advance_one_week": "TEST BUILD: advance one week",
+    "test_build_benchmark": "TEST BUILD: benchmark",
     "test_build_every_high_battle_between_pow": "Test build: every high battle between powers has a capital ship",
     "test_build_one_on_each_side_in_every_hig": "Test build: one on each side in every high battle between two powers",
     "the_game_s_text_and_handbook_more_langua": "The game's text and handbook. More languages come from players",
