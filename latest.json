@@ -2,5 +2,5 @@
   "version": "1.7.0",
   "title": "Jumps and fuel",
   "url": "https://github.com/Syncriel/void-trader/releases/tag/v1.7.0",
-  "vitadb": false
+  "vitadb": true
 }
