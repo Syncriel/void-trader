@@ -16,8 +16,11 @@ is not published, and pull requests aren't accepted.
 
 ## What's in the game
 
-- The 100 nearest real star systems, each with its own economy, planets, gas giants, asteroid belts and
-  six kinds of station, and a 3D galaxy map with filters, trade routes, a star finder and favourites.
+- 1,000 real star systems out to about 52 light years: the 100 nearest are the settled heart, each with its
+  own economy, planets, gas giants, asteroid belts and six kinds of station; past them a ring of frontier
+  worlds, then hundreds of empty systems with rich belts, stars you can't always scoop, rising danger, three
+  dead zones and a fuel tender if you run dry. A 3D galaxy map with filters, trade routes, a star finder
+  and favourites.
   A tank of fuel lasts several jumps, and a plotted route shows where you'll need to refuel.
 - A living galaxy: three rival powers and the independents, with factions in every system that fight
   wars, hold elections, boom, bust and expand week by week. Your missions and trade change who rules.
@@ -54,6 +57,10 @@ is not published, and pull requests aren't accepted.
 ![Firing on a capital ship's shield while its relays stand](images/capital-fight.png)
 
 ![Two capital ships face off over a battle](images/capital-ships.png)
+
+![The 1,000-star galaxy map, with the dead zones in red](images/galaxy-1000-stars.png)
+
+![A fuel tender comes out to you in an empty system](images/fuel-tender.png)
 
 ![A station market](images/market.png)
 

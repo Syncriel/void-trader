@@ -81,7 +81,7 @@ In warp you sometimes hear a distress call. Tap the box while it shows to drop o
 
 # Hyperspace and the galaxy map
 
-The galaxy map shows the hundred real stars nearest the Sun in 3D. Drag a finger or use the left stick to turn and tilt it, the right stick to move up and down, and L/R to zoom. Select goes back to the view round your star. While a course is plotted, tap CLEAR ROUTE at the bottom left to clear it and its lines and go back to your own star (or press Cross on the plotted star).
+The galaxy map shows a thousand real stars nearest the Sun in 3D: the hundred nearest, where people have lived longest, and beyond them the wider galaxy, mostly empty. Drag a finger or use the left stick to turn and tilt it, the right stick to move up and down, and L/R to zoom. Select goes back to the view round your star. While a course is plotted, tap CLEAR ROUTE at the bottom left to clear it and its lines and go back to your own star (or press Cross on the plotted star).
 
 ## Jumps and fuel
 
@@ -89,7 +89,7 @@ Your drive sets how far one jump can go, and your tank holds fuel for four of th
 
 ## Star details and filters
 
-The panel beside the map has tabs: STAR describes the selected star (economy, tech level, law, the power that holds it, who runs it and its state), FILTER highlights stars by economy, tech level, law, missions or a good you want to trade, ROUTES suggests trade runs, POWERS shows who holds which stars, FIND searches for a star by name, and the star tab holds your favourites. On FIND, pick letters with the D-pad and Cross (or tap them; on a PC just type); the list below shows every star whose name, or any word in it, starts with what you've typed, nearest first. Move Down to the list and Cross selects a star and centres the map on it; Cross again plots the course. Square deletes a letter. When filters are on, the FILTER tab is shown in yellow. Press Triangle to change tab. Square on the map shows the selected star's own system map, where Cross on a station plots a course straight to it.
+The panel beside the map has tabs: STAR describes the selected star (economy, tech level, law, the power that holds it, who runs it and its state), FILTER highlights stars by economy, tech level, law, missions or a good you want to trade, ROUTES suggests trade runs, POWERS shows who holds which stars, FIND searches for a star by name, and the star tab holds your favourites. On FIND, pick letters with the D-pad and Cross (or tap them; on a PC just type); the list below shows every star whose name, or any word in it, starts with what you've typed, nearest first. Move Down to the list and Cross selects a star and centres the map on it; Cross again plots the course. Square deletes a letter. FILTER's Within row keeps the matches to one jump, or to 15, 25 or 40 light years of where you are. Every match wears a gold box, and names are shown wherever there's room: zoom in to read the rest. When filters are on, the FILTER tab is shown in yellow. Press Triangle to change tab. Square on the map shows the selected star's own system map, where Cross on a station plots a course straight to it.
 
 ## Favourites and home
 
@@ -98,6 +98,14 @@ The star tab keeps the stars and places you go back to. Its first row is your ho
 ## Lawless systems
 
 Systems below tech level 5 have no police. They're marked on the map. Pirates are more common there, but so are black markets.
+
+## The wider galaxy
+
+Past the hundred nearest stars, a ring of settled systems gives way to empty space. An uninhabited system has no station, market, police or missions, so you can't buy fuel there, but its belt is untouched and rich in gold and opals. The further you go from the Sun the more pirates wait for you, and three dead zones, drawn in red on the galaxy map, are the most dangerous places of all: the STAR tab warns you when a route enters one. Some of the far stars are further apart than a small drive can jump. FILTER's Station row finds the systems with (or without) a station.
+
+## Out of fuel
+
+If you are stranded - not enough fuel to jump anywhere, no station to dock at and no star you can scoop - the warning box offers a fuel tender: tap it (H on a PC). After a wait it drops in near you; hold within 400 m, below 120 m/s, and it fills you up for a jump to somewhere you can refuel. The price grows with the distance to the nearest station; what you can't pay is owed and paid when you next dock. In empty space, pirates sometimes hear the call first.
 
 [img galaxy-map.png | The galaxy map, with a course plotted]
 
@@ -326,7 +334,7 @@ Lasers, shield generators, missiles, chaff, a cargo bay extension and modules: d
 
 ## Fuel scoop
 
-Fly within 15% of the star's radius of its surface and fuel flows in, faster the closer you go, even in warp. Watch the heat arc: very close in the hull overheats and starts burning.
+Fly within 15% of the star's radius of its surface and fuel flows in, faster the closer you go, even in warp. Watch the heat arc: very close in the hull overheats and starts burning. Every star of the hundred nearest the Sun can be scooped, but further out not every star can: O, B, A, F, G and K stars at the full rate, early red dwarfs (M0 to M3) slowly, and late red dwarfs and white dwarfs not at all. The galaxy map's STAR tab and the system map show each star's class and whether it can be scooped, and FILTER's Scoop row finds the ones that can.
 
 ## Paint and name
 
@@ -352,7 +360,7 @@ The Most Wanted tab lists the biggest bounties you've claimed. The FACTIONS tab 
 
 ## Saving
 
-The title screen has three save slots: Up/Down picks one, Cross plays it or starts a new commander, Square twice deletes it. Triangle shows the credits: the libraries the game is built with and their licences. The game saves every time you dock, and the pause menu can save in flight when no pirates are near. To change commander without leaving the game, choose Save and return to title on the pause menu's Settings tab.
+The title screen has three save slots: Up/Down picks one, Cross plays it or starts a new commander, Square twice deletes it. Triangle shows the credits: the libraries the game is built with and their licences. The game saves every time you dock, and the pause menu can save in flight when no pirates are near. A saved game starts docked at the station of the system you were in; in a system with no station it starts in flight at the arrival point. To change commander without leaving the game, choose Save and return to title on the pause menu's Settings tab.
 
 [img commander.png | The Commander status screen]
 

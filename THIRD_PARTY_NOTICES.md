@@ -75,6 +75,10 @@ https://dejavu-fonts.github.io
 Star positions come from RECONS, "The One Hundred Nearest Star Systems"
 (Georgia State University, list of 1 January 2012). https://www.recons.org
 
+The stars past those hundred come from the Catalogue of Nearby Stars, 3rd edition (W. Gliese and
+H. Jahreiss, 1991; CNS3), as distributed by NASA's HEASARC (table cns3). https://heasarc.gsfc.nasa.gov
+Proper names follow the IAU's list of star names.
+
 ## Trademarks
 
 Void Trader is an unofficial fan homage to Elite and Frontier. Elite and Frontier are trademarks
