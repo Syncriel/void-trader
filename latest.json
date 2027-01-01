@@ -1,6 +1,6 @@
 {
-  "version": "1.9.0",
-  "title": "Beyond the cluster",
-  "url": "https://github.com/Syncriel/void-trader/releases/tag/v1.9.0",
-  "vitadb": true
+  "version": "1.9.1",
+  "title": "More news, and filters for it",
+  "url": "https://github.com/Syncriel/void-trader/releases/tag/v1.9.1",
+  "vitadb": false
 }
