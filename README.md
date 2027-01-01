@@ -129,6 +129,10 @@ by itself before a new version first saves over it, and once a day. Each slot ke
 backups (newer ones replace older ones), so they never pile up; to remove one, delete its
 `slotN_backupK.dat` file with VitaShell. For extra safety you can copy the whole folder to your PC.
 
+**Don't go back to an older version.** An older version can't read a save from a newer one. It shows
+the slot as empty, and a new commander saved there replaces yours for good. If VitaDB Downloader offers
+an "update" to a lower version number, skip it.
+
 ## Made with AI
 
 Void Trader is written with an AI assistant (Claude, by Anthropic): it is "vibecoded". Created by
